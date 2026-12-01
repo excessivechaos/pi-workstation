@@ -7,8 +7,13 @@
   "marginTokens": 50000,
   "bustTokens": 150000,
   "compactionModels": [
-    "commandcode/deepseek/deepseek-v4.1-flash"
+    "openai-codex/gpt-6-luna",
+    "anthropic/claude-haiku-5-5"
   ],
   "compactionThinking": "high",
+  "compactionThinkingByModel": {
+    "openai-codex/gpt-6-luna": "max",
+    "anthropic/claude-haiku-5-5": "high"
+  },
   "dryRun": false
 }
