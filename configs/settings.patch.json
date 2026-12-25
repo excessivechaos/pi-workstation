@@ -2,18 +2,12 @@
   "defaultProvider": "commandcode",
   "defaultModel": "deepseek/deepseek-v4.1-flash",
   "enabledModels": [
-    "commandcode/deepseek/deepseek-v4.1-flash",
     "anthropic/claude-haiku-5-5",
-    "anthropic/claude-opus-5-5",
-    "anthropic/claude-sonnet-5-5",
-    "commandcode/zai-org/GLM-5.3",
     "openai-codex/gpt-6-luna",
     "openai-codex/gpt-6.1-sol",
-    "openai-codex/gpt-6.1-terra",
     "openai-codex/gpt-6.3-astra",
-    "router/orchestrator",
-    "router/planner",
-    "router/worker"
+    "anthropic/claude-opus-5-6",
+    "anthropic/claude-sonnet-5-6"
   ],
   "modelThinkingLevels": {
     "anthropic/claude-haiku-5-5": "xhigh",
@@ -24,7 +18,8 @@
     "openai-codex/gpt-6-luna": "max",
     "openai-codex/gpt-6.1-sol": "xhigh",
     "openai-codex/gpt-6.1-terra": "xhigh",
-    "openai-codex/gpt-6.3-astra": "xhigh"
+    "openai-codex/gpt-6.3-astra": "xhigh",
+    "anthropic/claude-opus-5-6": "medium"
   },
   "compaction": {
     "enabled": false
